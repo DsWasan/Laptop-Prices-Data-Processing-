@@ -1,2 +1,2 @@
-# Laptop-Prices-Data-Processing-
+# Laptop Prices Data Processing-
 Data collection, preprocessing, and price prediction using Machine Learning (SVM)
